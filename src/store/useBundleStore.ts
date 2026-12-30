@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import type { CartLine } from "../types";
 import products from "../data/products.json";
-const STORAGE_KEY = "ecomexperts-security-bundle-v1";
+export const STORAGE_KEY = "ecomexperts-security-bundle-v1";
 const seeded: CartLine[] = products.flatMap((p: any) =>
   p.initialQuantity
     ? [
@@ -43,20 +43,32 @@ export const useBundleStore = create<State>((set, get) => ({
     })),
   setQuantity: (productId, variantId, quantity) =>
     set((s) => {
-      const key = (l: CartLine) =>
-        l.productId === productId && (l.variantId ?? "") === (variantId ?? "");
-      const existing = s.lines.find(key);
+      const normalizedQuantity = Math.max(0, Math.floor(quantity));
+
+      const isSameLine = (line: CartLine) =>
+        line.productId === productId &&
+        (line.variantId ?? "") === (variantId ?? "");
+
+      const existing = s.lines.some(isSameLine);
+
       const lines = existing
-        ? s.lines.map((l) =>
-            key(l) ? { ...l, quantity: Math.max(0, quantity) } : l,
+        ? s.lines.map((line) =>
+            isSameLine(line) ? { ...line, quantity: normalizedQuantity } : line,
           )
-        : [
-            ...s.lines,
-            ...(quantity > 0
-              ? [{ productId, ...(variantId ? { variantId } : {}), quantity }]
-              : []),
-          ];
-      return { lines: lines.filter((l) => l.quantity > 0) };
+        : normalizedQuantity > 0
+          ? [
+              ...s.lines,
+              {
+                productId,
+                ...(variantId ? { variantId } : {}),
+                quantity: normalizedQuantity,
+              },
+            ]
+          : s.lines;
+
+      return {
+        lines: lines.filter((line) => line.quantity > 0),
+      };
     }),
   save: () => {
     const s = get();
