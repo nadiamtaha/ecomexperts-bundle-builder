@@ -1,0 +1,148 @@
+[
+  {
+    "id": "cam-v4",
+    "name": "Wyze Cam v4",
+    "description": "The clearest Wyze Cam ever made.",
+    "category": "cameras",
+    "price": 27.98,
+    "compareAt": 35.98,
+    "badge": "Save 22%",
+    "image": "https://www.wyze.com/cdn/shop/files/WYZE_Cam_v4_White_1.png?v=1713379200&width=500",
+    "learnMore": "https://www.wyze.com/products/wyze-cam",
+    "variants": [
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "#f4f4f1"
+      },
+      {
+        "id": "grey",
+        "label": "Grey",
+        "swatch": "#9b9da2"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "#202124"
+      }
+    ],
+    "initialQuantity": 1
+  },
+  {
+    "id": "cam-pan-v3",
+    "name": "Wyze Cam Pan v3",
+    "description": "360\u00b0 pan and 180\u00b0 tilt security camera.",
+    "category": "cameras",
+    "price": 23.99,
+    "compareAt": 28.99,
+    "badge": "Save 17%",
+    "image": "https://www.wyze.com/cdn/shop/files/Wyze_Cam_Pan_v3_White_1.png?v=1675720000&width=500",
+    "variants": [
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "#f4f4f1"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "#202124"
+      }
+    ],
+    "initialQuantity": 2
+  },
+  {
+    "id": "floodlight-v2",
+    "name": "Wyze Cam Floodlight v2",
+    "description": "2K floodlight camera with a wide-angle view.",
+    "category": "cameras",
+    "price": 69.98,
+    "compareAt": 89.98,
+    "badge": "Save 22%",
+    "image": "https://www.wyze.com/cdn/shop/files/Wyze_Cam_Floodlight_v2_1.png?width=500",
+    "variants": [
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "#f4f4f1"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "#202124"
+      }
+    ]
+  },
+  {
+    "id": "doorbell",
+    "name": "Wyze Duo Cam Doorbell",
+    "description": "Two cameras. Two views. Double the porch protection.",
+    "category": "cameras",
+    "price": 69.98,
+    "image": "https://www.wyze.com/cdn/shop/files/Wyze_Duo_Cam_Doorbell_1.png?width=500"
+  },
+  {
+    "id": "battery-cam-pro",
+    "name": "Wyze Battery Cam Pro",
+    "description": "Protect anywhere with a completely wire-free camera.",
+    "category": "cameras",
+    "price": 89.98,
+    "image": "https://www.wyze.com/cdn/shop/files/Wyze_Battery_Cam_Pro_1.png?width=500",
+    "variants": [
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "#f4f4f1"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "#202124"
+      }
+    ]
+  },
+  {
+    "id": "motion-sensor",
+    "name": "Wyze Sense Motion Sensor",
+    "description": "Detect movement around your home.",
+    "category": "sensors",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1558008258-3256797b43f3?w=400&q=85",
+    "initialQuantity": 2,
+    "included": true,
+    "compareAt": 29.99
+  },
+  {
+    "id": "sense-hub",
+    "name": "Wyze Sense Hub (Required)",
+    "description": "The hub that connects your sensors.",
+    "category": "sensors",
+    "price": 0,
+    "compareAt": 29.92,
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=85",
+    "initialQuantity": 1,
+    "included": true
+  },
+  {
+    "id": "microsd",
+    "name": "Wyze MicroSD Card (256GB)",
+    "description": "Local storage for continuous recording.",
+    "category": "accessories",
+    "price": 20.98,
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=85",
+    "initialQuantity": 2,
+    "included": true,
+    "compareAt": 20.98
+  },
+  {
+    "id": "cam-unlimited",
+    "name": "Cam Unlimited",
+    "description": "Unlimited cloud video recording and smart detections.",
+    "category": "plan",
+    "price": 9.99,
+    "compareAt": 12.99,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=85",
+    "initialQuantity": 1,
+    "included": true
+  }
+]
